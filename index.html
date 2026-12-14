@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaking News from the Feed</title>
+<meta name="claude:search" content="An interactive 90-minute English lesson where students learn the conventions of a news report through the world of the novel Feed. Students check their answers in self-marking activities (sorting headlines, annotating a model report, spotting bias, ordering an inverted pyramid), plan with Audience, Message, Purpose, then write and self-check their own broadsheet news report. Styled like a newspaper front page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mut:light-dark(#5b6670,#9fb0ba);--red:#e3120b;--sl:light-dark(#2e6f8e,#7fc1df);--pan:light-dark(#e3ecf0,#1a2a33);--rule:light-dark(#d4dde2,#2b3d47);--ok:light-dark(#1d7a46,#5fd398);--bad:light-dark(#b3261e,#ff8a80);--card:light-dark(#ffffff,#14222a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,34px)}h3{font-size:20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+section{padding:36px 0;border-top:1px solid var(--rule)}
+p{max-width:70ch}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--ink);background:var(--card);cursor:pointer;font-weight:600}
+button.go{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
+select,input,textarea{border:1px solid var(--rule);border-radius:6px;background:var(--card);padding:8px 10px;min-height:44px;width:100%}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}
+.time{font-size:13px;color:var(--mut);font-weight:500}
+.fb{margin-top:12px;font-weight:600;min-height:1.6em}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.panel{background:var(--pan);border-radius:10px;padding:18px 20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.mast{border-bottom:4px double var(--ink);padding:20px 0 0}
+.mt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mut);border-bottom:1px solid var(--ink);padding-bottom:8px}
+.brand{font-family:"Source Serif 4",serif;font-weight:700;font-size:clamp(34px,7vw,64px);text-align:center;margin:10px 0 4px;letter-spacing:-.5px}
+.redtab{background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;display:inline-block}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding:26px 0 30px}
+.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.05}
+.hero .lede{font-size:18px}
+.amp{display:grid;gap:10px}
+.amp div{background:var(--pan);border-radius:10px;padding:12px 16px}
+.amp b{font-family:"Source Serif 4",serif;font-size:20px;color:var(--red)}
+.plan{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.plan a{font-size:13px;padding:6px 10px;border:1px solid var(--rule);border-radius:20px;color:var(--ink);text-decoration:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="mast"><div class="wrap">
+  <div class="mt"><span>MYP5 English Language and Literature · Unit 2: Connected</span><span>Anchor text: <i>Feed</i> by M. T. Anderson</span></div>
+  <div class="brand">The Daily Signal</div>
+  <div style="text-align:center;font-size:13px;color:var(--mut);padding-bottom:8px">Global context: Scientific and technical innovation · 90-minute lesson</div>
+</div></header>
+
+<div class="wrap hero">
+  <div>
+    <span class="redtab">BREAKING</span>
+    <h1>Breaking news from the feed: who gets to tell the story?</h1>
+    <p class="lede">In <i>Feed</i>, the news arrives straight into your head, mixed with adverts, music and chat. Today you will step outside the feed and write a real <b>broadsheet news report</b> about an event from the novel.</p>
+    <p><b>Global context: Scientific and technical innovation.</b> We explore who controls the technology that lives inside our bodies, who profits from it, and whose voices get heard when it goes wrong.</p>
+    <div class="plan" aria-label="Lesson parts">
+      <a href="#p1">Starter · 5 min</a><a href="#p2">Conventions · 8 min</a><a href="#p3">Model report · 12 min</a><a href="#p4">Headlines · 6 min</a><a href="#p5">Bias · 8 min</a><a href="#p6">Pyramid · 6 min</a><a href="#p7">Plan · 10 min</a><a href="#p8">Write and check · 35 min</a>
+    </div>
+  </div>
+  <div class="amp" aria-label="AMP reminder">
+    <p style="margin:0;font-weight:600">Last lesson's key, in use again today:</p>
+    <div><b>Audience</b><br>Who reads this report? What do they already know and expect?</div>
+    <div><b>Message</b><br>What happened, and what does your choice of facts and voices suggest about it?</div>
+    <div><b>Purpose</b><br>A news report informs. But every report also chooses whose story is told.</div>
+  </div>
+</div>
+
+<section id="p1"><div class="wrap">
+  <span class="tag">Starter</span> <span class="time">5 minutes</span>
+  <h2>AMP warm-up</h2>
+  <p>Answer the three questions, then check.</p>
+  <div id="quiz"></div>
+  <div class="row"><button class="go" data-check="quiz">Check my answers</button></div>
+  <div class="fb" id="fb-quiz" aria-live="polite"></div>
+</div></section>
+
+<style>
+.convs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:14px}
+.conv{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--card)}
+.conv h3{font-size:18px;margin-bottom:6px}
+.conv p{margin:0;font-size:15px}
+.conv .ex{margin-top:8px;font-size:14px;color:var(--sl)}
+</style>
+<section id="p2"><div class="wrap">
+  <span class="tag">Part 1</span> <span class="time">8 minutes</span>
+  <h2>The news report toolkit</h2>
+  <p>Read each convention and its example from the world of <i>Feed</i>. You will need all of them in your own report.</p>
+  <div class="convs" id="convs"></div>
+</div></section>
+
+<style>
+.paper{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px 24px;font-family:"Source Serif 4",serif;font-size:18px}
+.paper .seg{border-bottom:2px dotted var(--sl);cursor:pointer;padding:1px 0}
+.paper .seg.ok{background:color-mix(in srgb,var(--ok) 18%,transparent);border-color:var(--ok)}
+.paper .seg.bad{background:color-mix(in srgb,var(--bad) 18%,transparent);border-color:var(--bad)}
+.paper sup{font-family:Inter,sans-serif;font-size:12px;font-weight:700;color:#fff;background:var(--sl);border-radius:10px;padding:1px 6px;margin-left:3px}
+.paper h3{font-size:clamp(24px,3.4vw,32px)}
+.anno{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:16px}
+.anno label{font-size:14px;font-weight:600}
+.small{font-size:13px;color:var(--mut)}
+</style>
+<section id="p3"><div class="wrap">
+  <span class="tag">Part 2</span> <span class="time">12 minutes</span>
+  <h2>Annotate a model report</h2>
+  <p>This report is set in the world of <i>Feed</i>, about an event that does not happen in the novel. Each numbered part shows one convention. Choose the right convention for each number, then check.</p>
+  <div class="paper" id="model"></div>
+  <p class="small">Model report written for this lesson. All people, figures and quotations are invented.</p>
+  <div class="anno" id="anno"></div>
+  <div class="row"><button class="go" data-check="anno">Check my annotations</button><button data-reveal="anno">Show answers</button></div>
+  <div class="fb" id="fb-anno" aria-live="polite"></div>
+</div></section>
+
+<style>
+.sort{display:grid;gap:10px;margin-top:12px}
+.sort .it{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:12px;align-items:center;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;background:var(--card)}
+.sort .it span{font-family:"Source Serif 4",serif;font-size:18px;font-weight:600}
+.sort .it.ok{border-color:var(--ok)}.sort .it.bad{border-color:var(--bad)}
+@media(max-width:600px){.sort .it{grid-template-columns:1fr}}
+</style>
+<section id="p4"><div class="wrap">
+  <span class="tag">Part 3</span> <span class="time">6 minutes</span>
+  <h2>Tabloid, broadsheet or online?</h2>
+  <p>A <b>tabloid</b> is sensational and emotive. A <b>broadsheet</b> is measured and detailed. An <b>online</b> report is fast, updated and built for clicks and scrolling. Sort the headlines.</p>
+  <div class="sort" id="heads"></div>
+  <div class="row"><button class="go" data-check="heads">Check my sorting</button></div>
+  <div class="fb" id="fb-heads" aria-live="polite"></div>
+</div></section>
+
+<style>
+.biased{font-family:"Source Serif 4",serif;font-size:19px;line-height:1.9}
+.w{cursor:pointer;border-radius:4px;padding:1px 2px}
+.w.on{background:color-mix(in srgb,var(--red) 22%,transparent);outline:1px solid var(--red)}
+.w.hit{background:color-mix(in srgb,var(--ok) 25%,transparent)}
+.w.miss{text-decoration:underline wavy var(--bad)}
+</style>
+<section id="p5"><div class="wrap">
+  <span class="tag">Part 4</span> <span class="time">8 minutes</span>
+  <h2>Spot the bias</h2>
+  <p>This tabloid paragraph reports the same outage as the model. Click every word or phrase that is <b>loaded</b>: words that judge, exaggerate or stir up emotion. There are eight. Then check.</p>
+  <div class="panel biased" id="bias"></div>
+  <div class="row"><button class="go" data-check="bias">Check my choices</button><button data-reveal="bias">Show answers</button></div>
+  <div class="fb" id="fb-bias" aria-live="polite"></div>
+  <h3 style="margin-top:22px">Now rewrite it for a broadsheet</h3>
+  <p>Rewrite the paragraph in neutral, factual language. Keep the facts; lose the judgement.</p>
+  <textarea id="neutral" rows="5" aria-label="Neutral rewrite"></textarea>
+  <div class="row"><button data-show="neutral-model">Compare with a model rewrite</button></div>
+  <div class="panel" id="neutral-model" hidden style="margin-top:12px">A six-hour fault in the feed network left millions of users without their feeds on Tuesday night. Parents have asked FeedTech to explain the cause. The company has not yet said what went wrong.</div>
+</div></section>
+
+<style>
+.pyr{display:grid;gap:8px;margin-top:12px}
+.pi{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--card)}
+.pi .n{font-family:"Source Serif 4",serif;font-weight:700;font-size:22px;text-align:center;color:var(--red)}
+.pi .b{display:flex;gap:6px}.pi .b button{min-width:44px;padding:6px}
+.pi.ok{border-color:var(--ok)}.pi.bad{border-color:var(--bad)}
+.tri{width:100%;max-width:340px;margin:8px 0 0}
+</style>
+<section id="p6"><div class="wrap">
+  <span class="tag">Part 5</span> <span class="time">6 minutes</span>
+  <h2>Build the inverted pyramid</h2>
+  <p>News reports put the most important information first and the least important last, so a reader who stops early still gets the story, and an editor can cut from the bottom. Put these paragraphs in the right order with the arrows.</p>
+  <svg class="tri" viewBox="0 0 340 120" role="img" aria-label="Inverted pyramid: most important at the top, least at the bottom"><polygon points="0,0 340,0 170,120" fill="var(--pan)" stroke="var(--sl)"/><text x="170" y="24" text-anchor="middle" font-size="14" fill="currentColor" font-family="Inter">Most important: 5 Ws</text><text x="170" y="56" text-anchor="middle" font-size="13" fill="currentColor" font-family="Inter">Key details and quotations</text><text x="170" y="86" text-anchor="middle" font-size="12" fill="currentColor" font-family="Inter">Background</text></svg>
+  <div class="pyr" id="pyr"></div>
+  <div class="row"><button class="go" data-check="pyr">Check my order</button><button id="reshuffle">Shuffle again</button></div>
+  <div class="fb" id="fb-pyr" aria-live="polite"></div>
+</div></section>
+
+<style>
+.briefs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:14px 0}
+.brief{border:2px solid var(--rule);border-radius:10px;padding:16px;background:var(--card);cursor:pointer;text-align:left;font-weight:400;min-height:auto}
+.brief[aria-pressed=true]{border-color:var(--red);background:color-mix(in srgb,var(--red) 7%,var(--card))}
+.brief h3{margin-bottom:6px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.form label{font-weight:600;font-size:14px;display:grid;gap:4px}
+</style>
+<section id="p7"><div class="wrap">
+  <span class="tag">Part 6</span> <span class="time">10 minutes</span>
+  <h2>Your brief: choose and plan</h2>
+  <p>Choose <b>one</b> event from the novel. You are a reporter for <b>The Daily Signal</b>, a broadsheet newspaper read by adults who still read the news outside the feed.</p>
+  <div class="briefs" id="briefs"></div>
+  <div class="panel" style="margin-bottom:14px"><b>Global context: Scientific and technical innovation.</b> Your report must inform readers about what happened, and through your choice of facts and voices, raise the question of who controls feed technology and who is left behind.</div>
+  <h3>AMP plan</h3>
+  <div class="form">
+    <label>Audience: who exactly reads The Daily Signal?<input id="pA"></label>
+    <label>Message: what should readers understand by the end? (one sentence)<input id="pM"></label>
+    <label>Purpose: what is your report trying to do?<input id="pP"></label>
+    <label>Whose voices will you quote, and whose might be missing?<input id="pV"></label>
+  </div>
+  <h3 style="margin-top:18px">The 5 Ws for your lead paragraph</h3>
+  <div class="form">
+    <label>Who?<input id="w1"></label><label>What?<input id="w2"></label><label>Where?<input id="w3"></label><label>When?<input id="w4"></label><label>Why or how?<input id="w5"></label>
+  </div>
+</div></section>
+
+<style>
+.write{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;margin-top:10px}
+.write label{font-weight:600;font-size:14px;display:grid;gap:4px;margin-bottom:12px}
+#body{min-height:380px;font-family:"Source Serif 4",serif;font-size:17px;line-height:1.6}
+.count{font-size:14px;font-weight:600}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.checks li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:6px;font-size:15px}
+.checks .ic{font-weight:700}.checks .y{color:var(--ok)}.checks .n{color:var(--bad)}.checks .q{color:var(--mut)}
+.self{display:grid;gap:8px;margin-top:10px}
+.self label{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:start;gap:6px;font-size:15px;font-weight:400}
+.self input{min-height:22px;width:20px;margin:3px 0 0}
+.toddle{border:2px solid var(--red);border-radius:10px;padding:16px 18px;margin-top:22px}
+@media(max-width:820px){.write{grid-template-columns:1fr}}
+</style>
+<section id="p8"><div class="wrap">
+  <span class="tag">Part 7</span> <span class="time">35 minutes</span>
+  <h2>Write, then check your report</h2>
+  <p>Write <b>350 to 450 words</b>. Leave a blank line between paragraphs. Your draft saves in this browser as you type, but only on this device: download or copy it before you leave.</p>
+  <div class="write">
+    <div>
+      <label>Your name<input id="nm" autocomplete="name"></label>
+      <label>Headline<input id="hl"></label>
+      <label>Byline and dateline (for example: By Alex Tamm, Moon, Tuesday)<input id="by"></label>
+      <label>Report<textarea id="body"></textarea></label>
+      <div class="count" id="count">0 words</div>
+    </div>
+    <div>
+      <div class="panel">
+        <h3>Automatic checks</h3>
+        <p class="small" style="margin-top:0">These checks look for conventions. They cannot judge quality: that is your job.</p>
+        <ul class="checks" id="checks"></ul>
+        <div class="row"><button class="go" id="run">Run my checks</button></div>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h3>Self-check</h3>
+        <div class="self" id="self"></div>
+      </div>
+    </div>
+  </div>
+  <div class="toddle">
+    <h3>Hand it in on Toddle</h3>
+    <ol style="margin:0 0 10px;padding-left:20px">
+      <li>Download your report as a Word file (or copy it and paste it into a Word document).</li>
+      <li>Check the file name includes your name.</li>
+      <li>Upload the file to this lesson's task on Toddle.</li>
+    </ol>
+    <div class="row"><button class="go" id="dl">Download as Word file</button><button id="cp">Copy my report</button></div>
+    <div class="fb" id="fb-out" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<footer class="wrap" style="padding:24px 18px 40px;font-size:13px;color:var(--mut);border-top:1px solid var(--rule)">MYP5 U2 ELL CW Lesson 22: Breaking News from the Feed</footer>
+
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fb = (id, ok, msg) => { const e = $('#fb-' + id); e.className = 'fb ' + (ok ? 'ok' : 'bad'); e.textContent = msg; };
+
+/* ---------- Starter quiz ---------- */
+const QUIZ = [
+  { q: 'A news report in a broadsheet newspaper. Which is its main purpose?', o: ['To sell a product', 'To inform readers about an event', 'To entertain with a made-up story', 'To give personal advice'], a: 1, why: 'News reports inform. But the facts and voices a reporter chooses still shape the message.' },
+  { q: 'In Lesson 21 the feed ad told Titus "Your friends are already wearing them." Which part of AMP does this line target most?', o: ['Audience: it uses what Titus fears and wants', 'Message: it states a neutral fact', 'Purpose: it is there to inform'], a: 0, why: 'It works on the audience: it knows Titus fears being left out.' },
+  { q: 'Two reports on the same event quote different people. What changes most?', o: ['The audience', 'The implied message', 'Nothing important'], a: 1, why: 'Who gets quoted shapes the implied message, even when the facts are the same.' },
+];
+$('#quiz').innerHTML = QUIZ.map((x, i) => `<fieldset style="border:1px solid var(--rule);border-radius:10px;padding:12px 16px;margin:0 0 10px"><legend style="font-weight:600;padding:0 6px">${i + 1}. ${esc(x.q)}</legend>${x.o.map((o, j) => `<label style="display:flex;gap:8px;align-items:center;min-height:36px"><input type="radio" name="q${i}" value="${j}" style="width:20px;min-height:20px"> ${esc(o)}</label>`).join('')}<div class="small" id="why${i}"></div></fieldset>`).join('');
+
+/* ---------- Conventions ---------- */
+const CONV = [
+  ['Types of newspaper', 'Tabloid: sensational, emotive, image-heavy. Broadsheet: measured and detailed. Online: fast, updated, linked.', 'Today you write for a broadsheet.'],
+  ['Masthead, byline and dateline', 'The newspaper name and date at the top; the reporter\'s name and the place the story comes from.', 'By Mira Kask, The Moon'],
+  ['Headline', 'Short and punchy. Tabloids use puns, alliteration and dropped words. Broadsheets are clearer and calmer.', 'Millions cut off as feed network fails for six hours'],
+  ['Lead paragraph', 'One or two sentences that answer who, what, where, when, and why or how.', 'Millions of feed users lost their feeds for six hours on Tuesday night after a fault in FeedTech\'s network, the company said.'],
+  ['Inverted pyramid', 'Most important information first, background last. A reader can stop early and still know the story.', 'Lead, then key details and quotations, then history and context.'],
+  ['Embedded quotations', 'Direct quotations from witnesses, officials and experts, with an attribution verb (said, told, added).', '"We could not even call for help," said one parent.'],
+  ['Bias', 'Created by which facts are chosen, which voices are quoted, what is left out, and loaded words.', 'Quoting only FeedTech makes the outage sound minor.'],
+  ['Copy and vague language', 'Tabloid copy is emotive. Watch for euphemism and vague phrases that hide what really happened.', '"A limited service interruption" for six hours of silence.'],
+  ['Visuals and captions', 'Photographs and captions shape how readers feel. Faces show emotion; captions tell us how to read the image.', 'Caption: Families gather outside a feed clinic on Wednesday.'],
+];
+$('#convs').innerHTML = CONV.map(c => `<div class="conv"><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p><div class="ex">${esc(c[2])}</div></div>`).join('');
+
+/* ---------- Model report ---------- */
+const OPTS = ['Headline', 'Byline and dateline', 'Lead paragraph (5 Ws)', 'Quotation from a witness', 'Quotation from an official', 'Vague language (euphemism)', 'Background detail', 'Expert quotation'];
+const MODEL = [
+  { t: 'Millions cut off as feed network fails for six hours', h: 1, a: 0 },
+  { t: 'By Mira Kask, East Coast Bureau, Wednesday', a: 1, cls: 'small' },
+  { t: 'Millions of feed users across the East Coast lost access to their feeds for six hours on Tuesday night after a fault in FeedTech\'s main network, the company confirmed yesterday.', a: 2 },
+  { t: 'Hospitals reported a sharp rise in visits from people who said they felt confused and frightened without the feed. Some users could not unlock their cars or homes.' },
+  { t: '"My son just sat on the floor. He didn\'t know how to ask me what was wrong without his feed," said Dana Rees, a mother of two from a suburb near Boston.', a: 3 },
+  { t: '"We deeply regret the inconvenience to our valued customers, and normal service is fully restored," a FeedTech spokesperson said.', a: 4 },
+  { t: 'The company described the six-hour failure as "a limited service interruption" and did not say what caused it.', a: 5 },
+  { t: 'Parents\' groups have demanded an independent inquiry.' },
+  { t: 'Dr Ilse Varga, who studies brain implants, said the outage showed how much people now depend on a single company. "When one network fails, millions of minds go quiet at once," she said.', a: 7 },
+  { t: 'Feed implants were introduced more than a generation ago and are now carried by most of the population, many of whom received them as babies.', a: 6 },
+];
+let n = 0;
+MODEL.forEach(m => { if (m.a !== undefined) m.n = ++n; });
+const ANS = MODEL.filter(m => m.n).map(m => m.a);
+$('#model').innerHTML = MODEL.map(m => {
+  const inner = m.n ? `<span class="seg" data-n="${m.n}" tabindex="0">${esc(m.t)}</span><sup>${m.n}</sup>` : esc(m.t);
+  return m.h ? `<h3>${inner}</h3>` : `<p${m.cls ? ` class="${m.cls}" style="font-family:Inter"` : ''}>${inner}</p>`;
+}).join('');
+$('#anno').innerHTML = ANS.map((_, i) => `<label>Part ${i + 1}<select id="an${i}"><option value="">Choose...</option>${OPTS.map((o, j) => `<option value="${j}">${esc(o)}</option>`).join('')}</select></label>`).join('');
+$$('#model .seg').forEach(s => { const go = () => $('#an' + (s.dataset.n - 1)).focus(); s.addEventListener('click', go); s.addEventListener('keydown', e => { if (e.key === 'Enter') go(); }); });
+
+/* ---------- Headlines ---------- */
+const HEADS = [
+  ['BRAIN DRAIN! Feed fail leaves nation zombified', 'Tabloid'],
+  ['Millions cut off as feed network fails for six hours', 'Broadsheet'],
+  ['LIVE: FeedTech says service restored, updates every 10 minutes', 'Online'],
+  ['Outage raises questions over who controls feed technology', 'Broadsheet'],
+  ['Feed-fury: mums slam tech giant\'s night of shame', 'Tabloid'],
+  ['Feed outage: 7 things you need to know right now', 'Online'],
+];
+const order = [3, 0, 5, 1, 4, 2];
+$('#heads').innerHTML = order.map(i => `<div class="it" id="hd${i}"><span>${esc(HEADS[i][0])}</span><select aria-label="Type for: ${esc(HEADS[i][0])}"><option value="">Choose...</option><option>Tabloid</option><option>Broadsheet</option><option>Online</option></select></div>`).join('');
+
+/* ---------- Bias ---------- */
+const BIAS = 'Furious families were left [[terrified]] last night after [[tech giant]] FeedTech\'s [[shambolic]] network crashed, [[plunging]] [[helpless]] kids into a [[nightmare]] of silence. [[Fat-cat]] bosses stayed silent as [[outraged]] parents demanded answers.';
+let bi = 0;
+$('#bias').innerHTML = BIAS.replace(/\[\[(.+?)\]\]|([^\s\[]+)/g, (m, hit, w) => `<span class="w" tabindex="0" role="button" aria-pressed="false" data-hit="${hit ? 1 : 0}">${esc(hit || w)}</span>`).replace(/<\/span><span/g, '</span> <span');
+// "Furious" is loaded too; count it as an accepted extra
+$$('#bias .w').forEach(w => { if (w.textContent === 'Furious') w.dataset.extra = 1; const t = () => { w.classList.toggle('on'); w.setAttribute('aria-pressed', w.classList.contains('on')); }; w.addEventListener('click', t); w.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t(); } }); });
+
+/* ---------- Pyramid ---------- */
+const PYR = [
+  'Students at a SchoolTM campus will have all feed advertising blocked during exams from next month, after teachers reported that some students received more than forty adverts an hour while writing.',
+  '"You cannot think about a poem while a shoe company is shouting in your head," said the campus director, Mr Andrus Pärn.',
+  '"I didn\'t even notice the ads until they stopped," said Kaia, 16, who took part in a trial of the block last term.',
+  'SchoolTM campuses have been run by feed companies for over a decade, and advertising has been part of lessons since they opened.',
+  'The policy will be reviewed at the end of the school year.',
+];
+let pyrOrder = [0, 1, 2, 3, 4];
+const shuffle = () => { do { for (let i = pyrOrder.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pyrOrder[i], pyrOrder[j]] = [pyrOrder[j], pyrOrder[i]]; } } while (pyrOrder.some((p, i) => p === i)); };
+shuffle();
+const drawPyr = () => { $('#pyr').innerHTML = pyrOrder.map((p, i) => `<div class="pi" data-p="${p}"><div class="n">${i + 1}</div><div>${esc(PYR[p])}</div><div class="b"><button aria-label="Move up" data-mv="${i}" data-d="-1" ${i === 0 ? 'disabled' : ''}>↑</button><button aria-label="Move down" data-mv="${i}" data-d="1" ${i === pyrOrder.length - 1 ? 'disabled' : ''}>↓</button></div></div>`).join(''); };
+drawPyr();
+$('#reshuffle').addEventListener('click', () => { shuffle(); drawPyr(); $('#fb-pyr').textContent = ''; });
+$('#pyr').addEventListener('click', e => { const b = e.target.closest('[data-mv]'); if (!b) return; const i = +b.dataset.mv, j = i + +b.dataset.d; [pyrOrder[i], pyrOrder[j]] = [pyrOrder[j], pyrOrder[i]]; drawPyr(); $('#fb-pyr').textContent = ''; });
+
+/* ---------- Checkers ---------- */
+const CHECK = {
+  quiz() { let s = 0; QUIZ.forEach((x, i) => { const v = $(`input[name=q${i}]:checked`); const ok = v && +v.value === x.a; if (ok) s++; $('#why' + i).textContent = v ? (ok ? 'Correct. ' : 'Not quite. ') + x.why : 'Choose an answer.'; }); fb('quiz', s === 3, `${s} of 3 correct.`); },
+  anno() { let s = 0; ANS.forEach((a, i) => { const v = $('#an' + i).value, seg = $(`#model .seg[data-n="${i + 1}"]`); const ok = v !== '' && +v === a; if (ok) s++; seg.classList.toggle('ok', ok); seg.classList.toggle('bad', !ok); }); fb('anno', s === ANS.length, `${s} of ${ANS.length} correct.` + (s < ANS.length ? ' Red parts need another look. Tip: one part is vague language hiding how serious the problem was.' : ' Excellent: you can see the skeleton of a news report.')); },
+  heads() { let s = 0; order.forEach(i => { const it = $('#hd' + i), v = $('select', it).value, ok = v === HEADS[i][1]; if (ok) s++; it.classList.toggle('ok', ok); it.classList.toggle('bad', !ok); }); fb('heads', s === HEADS.length, `${s} of ${HEADS.length} correct.` + (s < HEADS.length ? ' Look for emotive puns (tabloid), calm detail (broadsheet) and "live", lists and urgency (online).' : '')); },
+  bias() { let hit = 0, wrong = 0; $$('#bias .w').forEach(w => { const on = w.classList.contains('on'); w.classList.remove('hit', 'miss'); if (+w.dataset.hit && on) { hit++; w.classList.add('hit'); } else if (+w.dataset.hit && !on) w.classList.add('miss'); else if (on && !w.dataset.extra) wrong++; }); fb('bias', hit === 8 && !wrong, `You found ${hit} of 8 loaded words.` + (wrong ? ` ${wrong} of your choices are neutral words.` : '') + (hit < 8 ? ' Wavy underlines show the ones you missed.' : '')); },
+  pyr() { const ok = pyrOrder.every((p, i) => p === i); $$('#pyr .pi').forEach((el, i) => { el.classList.toggle('ok', +el.dataset.p === i); el.classList.toggle('bad', +el.dataset.p !== i); }); fb('pyr', ok, ok ? 'Correct. Lead, the director\'s key quotation, a student\'s reaction, background, then the least important detail.' : 'Not yet. Green paragraphs are in the right place. Ask: if the editor cut from the bottom, what could we lose first?'); },
+};
+document.addEventListener('click', e => { const c = e.target.closest('[data-check]'); if (c) CHECK[c.dataset.check](); });
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-reveal]'); if (!r) return;
+  if (r.dataset.reveal === 'anno') { ANS.forEach((a, i) => $('#an' + i).value = a); CHECK.anno(); }
+  if (r.dataset.reveal === 'bias') { $$('#bias .w').forEach(w => w.classList.toggle('on', +w.dataset.hit === 1)); CHECK.bias(); }
+});
+document.addEventListener('click', e => { const r = e.target.closest('[data-show]'); if (r) { const p = $('#' + r.dataset.show); p.hidden = !p.hidden; } });
+
+/* ---------- Briefs ---------- */
+const BRIEFS = [
+  ['Attack at the Moon club', 'During their spring break on the Moon, Titus and his friends are at a nightclub when a man touches them and their feeds shut down. They wake up in hospital. Report the attack and its aftermath.', 'Possible voices: a doctor, a club worker, a parent, a FeedTech spokesperson, the police.'],
+  ['FeedTech refuses a repair', 'Violet\'s feed was damaged in the same attack and is now failing. FeedTech refuses to pay for a repair because her shopping record makes her a poor "investment". Report on the family\'s appeal and the company\'s decision.', 'Possible voices: Violet\'s father, a doctor, a FeedTech spokesperson, a consumer-rights expert.'],
+];
+let brief = 0;
+$('#briefs').innerHTML = BRIEFS.map((b, i) => `<button class="brief" data-b="${i}" aria-pressed="${i === 0}"><span class="tag">Option ${'AB'[i]}</span><h3>${esc(b[0])}</h3><p style="margin:0 0 6px">${esc(b[1])}</p><p class="small" style="margin:0">${esc(b[2])}</p></button>`).join('');
+$('#briefs').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (!b) return; brief = +b.dataset.b; $$('#briefs .brief').forEach(x => x.setAttribute('aria-pressed', x === b)); save(); });
+
+/* ---------- Writing and checks ---------- */
+const SELF = ['My headline is clear and calm, not sensational.', 'My lead paragraph answers who, what, where, when, and why or how.', 'My paragraphs follow the inverted pyramid.', 'I quote at least two different voices, including one that might usually be ignored.', 'My language is neutral: no loaded words outside quotations.', 'My report raises a question about who controls feed technology.'];
+$('#self').innerHTML = SELF.map((s, i) => `<label><input type="checkbox" id="s${i}"> <span>${esc(s)}</span></label>`).join('');
+const LOADED = ['shocking', 'terrified', 'nightmare', 'shambolic', 'disgusting', 'evil', 'outrage', 'outraged', 'horror', 'sick', 'crazed', 'thug', 'fat-cat', 'helpless', 'disaster', 'heartless', 'greedy'];
+const words = t => (t.match(/\S+/g) || []).length;
+const paras = t => t.split(/\n\s*\n|\n/).map(p => p.trim()).filter(Boolean);
+const upd = () => { const w = words($('#body').value); $('#count').textContent = `${w} words` + (w < 350 ? ` (aim for 350 to 450)` : w > 450 ? ' (a little over: can you cut?)' : ' (on target)'); };
+function runChecks() {
+  const hl = $('#hl').value.trim(), by = $('#by').value.trim(), body = $('#body').value, ps = paras(body), w = words(body);
+  const lead = ps[0] || '', outside = body.replace(/["“][^"”]*["”]/g, ' ');
+  const quotes = (body.match(/["“][^"”]{3,}["”]/g) || []).length;
+  const loaded = LOADED.filter(x => new RegExp('\\b' + x + '\\b', 'i').test(outside));
+  const res = [
+    [!!hl && words(hl) <= 12, hl ? `Headline: ${words(hl)} words` + (words(hl) > 12 ? '. Try 12 or fewer.' : '.') : 'Add a headline.'],
+    [!!by, by ? 'Byline and dateline included.' : 'Add a byline and dateline.'],
+    [w >= 330 && w <= 470, `${w} words. Target: 350 to 450.`],
+    [ps.length >= 4, `${ps.length} paragraphs. A news report usually has at least 4 short paragraphs.`],
+    [!!lead && words(lead) <= 45, lead ? `Lead paragraph: ${words(lead)} words` + (words(lead) > 45 ? '. Too long: a lead is one or two sentences.' : '.') : 'Write a lead paragraph.'],
+    [/\b(yesterday|today|tonight|last night|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday)|this (morning|week)|\d{1,2}:\d{2})\b/i.test(lead), 'Lead says WHEN it happened.' ],
+    [quotes >= 2, `${quotes} direct quotation${quotes === 1 ? '' : 's'} found. Aim for at least 2 voices.`],
+    [/\b(said|says|told|added|explained|according to|confirmed|claimed)\b/i.test(body), 'Attribution verbs (said, told, added...) used.'],
+    [!/\b(I|my|me|we|our)\b/.test(outside), 'Third person outside quotations (no I, my, we).'],
+    [!loaded.length, loaded.length ? `Loaded words outside quotations: ${loaded.join(', ')}. A broadsheet stays neutral.` : 'No common loaded words found outside quotations.'],
+  ];
+  res[5][1] = res[5][0] ? 'Lead says WHEN it happened.' : 'Lead: add WHEN (for example "on Tuesday night").';
+  $('#checks').innerHTML = res.map(([ok, m]) => `<li><span class="ic ${ok ? 'y' : 'n'}">${ok ? '✓' : '✗'}</span><span>${esc(m)}</span></li>`).join('');
+}
+$('#checks').innerHTML = '<li><span class="ic q">?</span><span>Write your report, then press Run my checks.</span></li>';
+$('#run').addEventListener('click', runChecks);
+
+/* ---------- Save, download, copy ---------- */
+const KEY = 'feed-news-report-v1', FIELDS = ['nm', 'hl', 'by', 'body', 'neutral', 'pA', 'pM', 'pP', 'pV', 'w1', 'w2', 'w3', 'w4', 'w5'];
+function save() { try { const d = { brief, self: SELF.map((_, i) => $('#s' + i).checked) }; FIELDS.forEach(f => d[f] = $('#' + f).value); localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d) { FIELDS.forEach(f => { if (d[f] != null) $('#' + f).value = d[f]; }); (d.self || []).forEach((v, i) => $('#s' + i).checked = v); if (d.brief != null) { brief = d.brief; $$('#briefs .brief').forEach((x, i) => x.setAttribute('aria-pressed', i === brief)); } } } catch (e) {}
+document.addEventListener('input', () => { upd(); save(); });
+upd();
+const plain = () => [`Name: ${$('#nm').value}`, `Brief: ${BRIEFS[brief][0]}`, '', $('#hl').value, $('#by').value, '', $('#body').value].join('\n');
+$('#dl').addEventListener('click', () => {
+  const nm = $('#nm').value.trim();
+  if (!nm) { fb('out', false, 'Add your name first.'); $('#nm').focus(); return; }
+  const ps = paras($('#body').value).map(p => `<p>${esc(p)}</p>`).join('');
+  const html = `<html><head><meta charset="utf-8"><title>News report</title></head><body style="font-family:Georgia,serif;font-size:12pt"><p style="font-family:Arial;font-size:10pt">${esc(nm)} · MYP5 U2 Lesson 22 · Brief: ${esc(BRIEFS[brief][0])}</p><h1 style="font-size:22pt">${esc($('#hl').value)}</h1><p><i>${esc($('#by').value)}</i></p>${ps}</body></html>`;
+  try {
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿', html], { type: 'application/msword' }));
+    a.download = `Feed news report - ${nm.replace(/[^\p{L}\p{N} .\-_]/gu, '')}.doc`; document.body.appendChild(a); a.click(); a.remove();
+    fb('out', true, 'Download started. If nothing happened, use Copy my report and paste it into a Word document.');
+  } catch (e) { fb('out', false, 'Download is blocked here. Use Copy my report and paste it into a Word document.'); }
+});
+$('#cp').addEventListener('click', async () => { try { await navigator.clipboard.writeText(plain()); fb('out', true, 'Copied. Paste it into a Word document and upload it to Toddle.'); } catch (e) { fb('out', false, 'Copy is blocked here. Select your text and copy it with Ctrl+C (Cmd+C on a Mac).'); } });
+}
+</script>
+</body>
+</html>
